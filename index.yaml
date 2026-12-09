@@ -7,6 +7,41 @@ entries:
           description: The chart version now matches the exporter version, so it jumps from 0.2.5 to the exporter release
       artifacthub.io/images: |
         - name: tautulli-exporter
+          image: ghcr.io/mm503/tautulli-exporter:1.1.2
+          platforms:
+            - linux/amd64
+            - linux/arm64
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 1.1.2
+    created: "2026-12-09T03:08:51.35427936Z"
+    description: Prometheus exporter for Plex Media Server metrics via the Tautulli
+      API
+    digest: 8a8023131c6f6e1b7831855cb956f23f310ab8dddd5c1dd726af134f12bcd5b1
+    home: https://github.com/mm503/tautulli-exporter
+    icon: https://raw.githubusercontent.com/Tautulli/Tautulli/master/data/interfaces/default/images/logo-circle.png
+    keywords:
+    - prometheus
+    - exporter
+    - plex
+    - tautulli
+    - monitoring
+    maintainers:
+    - name: mm503
+      url: https://github.com/mm503
+    name: tautulli-exporter
+    sources:
+    - https://github.com/mm503/tautulli-exporter
+    type: application
+    urls:
+    - https://github.com/mm503/tautulli-exporter/releases/download/v1.1.2/tautulli-exporter-1.1.2.tgz
+    version: 1.1.2
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: The chart version now matches the exporter version, so it jumps from 0.2.5 to the exporter release
+      artifacthub.io/images: |
+        - name: tautulli-exporter
           image: ghcr.io/mm503/tautulli-exporter:1.1.1
           platforms:
             - linux/amd64
@@ -219,4 +254,4 @@ entries:
     urls:
     - https://github.com/mm503/tautulli-exporter/releases/download/tautulli-exporter-0.2.1/tautulli-exporter-0.2.1.tgz
     version: 0.2.1
-generated: "2026-11-11T17:38:46.535681695Z"
+generated: "2026-12-09T03:08:51.353354555Z"
