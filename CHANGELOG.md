@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/mm503/tautulli-exporter/compare/v1.1.1...v1.1.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update golang docker tag to v1.27.5 ([1fc429e](https://github.com/mm503/tautulli-exporter/commit/1fc429e5d9502d4b9b72097b5f2655ed9e55e52c))
+
 ## [1.1.1](https://github.com/mm503/tautulli-exporter/compare/v1.1.0...v1.1.1) (2026-11-11)
 
 
